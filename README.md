@@ -1,5 +1,7 @@
 # Liuba Photo Poster Skill
 
+[中文版海报](docs/gallery-zh.md)
+
 ## 风景
 
 | 原片 | 生成海报 |
