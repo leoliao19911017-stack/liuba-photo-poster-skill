@@ -18,13 +18,19 @@
 
 在 Pinterest 找到对应图像，再向原发布机构核实原片与授权。点击任一图片可查看大图。
 
-### 人物 · DUST
+### 月面人物 · DUST
 
 | 原片 | 生成海报 |
 | --- | --- |
 | [<img src="docs/images/tests/person-original.jpg" width="320" alt="NASA 原片，巴兹·奥尔德林站在月面上">](docs/images/tests/person-original.jpg) | [<img src="docs/images/tests/person-poster.jpg" width="320" alt="DUST 复古彩印海报，宇航服头盔和肩部穿过衬线大字">](docs/images/tests/person-poster.jpg) |
 
-### 物体 · GLEAM
+### 人像 · RISE
+
+| 原片 | 生成海报 |
+| --- | --- |
+| [<img src="docs/images/tests/portrait-original.jpg" width="320" alt="NASA 原片，珍妮特·埃普斯穿着宇航服站在舱门内">](docs/images/tests/portrait-original.jpg) | [<img src="docs/images/tests/portrait-poster.jpg" width="320" alt="RISE 复古彩印海报，人物穿过红色大字进入暖米白留白">](docs/images/tests/portrait-poster.jpg) |
+
+### 静物 · GLEAM
 
 | 原片 | 生成海报 |
 | --- | --- |
