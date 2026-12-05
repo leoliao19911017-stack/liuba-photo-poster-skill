@@ -11,7 +11,7 @@ Use warm ivory paper across the upper third. Set these exact two lines of small,
 
 Set [WORD] exactly once in a single line of enormous, high-contrast uppercase serif letters across the center, in [readable color taken from a named part of the photo]. Position the word so [specific photo contour] comes from [grounded lower scene], sits in front of [part of one stroke], and visibly continues above the cap line into the ivory field. Keep each letter's identifying features visible at thumbnail size, especially key stems, counters or the apex of an A. When the foreground is wide, align its overlap near a gap between two letters. Adjust the type position and the crop to achieve this overlap while preserving physical proportions and the connection to the scene.
 
-Let the original light, background tones and irregular natural contours carry the photograph into the paper around the subject and through the gaps in the type. Preserve the subject's crisp silhouette and avoid a straight horizontal join, white cutout halos and a broad generic gradient. Print the photo and the large word with fine, visible round color halftone dots, denser in shade and sparser in light, with subtle ink misregistration. Keep the ivory field quiet and preserve photographic detail in the subject.
+Let the original light, background tones and irregular natural contours carry the photograph into the paper around the subject and through the gaps in the type. Preserve the subject's crisp silhouette and avoid a straight horizontal join, white cutout halos and a broad generic gradient. Print the photo and the large word with fine, visible round color halftone dots, denser in shade and sparser in light, with subtle ink misregistration. Keep photographic detail in the subject. The exposed ivory field is flat, clean and even right up to each edge, with only faint paper tooth. Keep heavy screening in the inked areas so the blank paper has no visible dot field, worn corners, creases or stains.
 
 One standalone poster with the single word and two lines as the only added text. No inset, ORIGINAL label, watermark, ornamental border, mockup, extra objects or frames.
 ```
@@ -25,3 +25,4 @@ One standalone poster with the single word and two lines as the only added text.
 | 单词难认或诗句有错 | 保留照片层和构图，缩小重叠范围或沿水平方向移动文字。把正确拼写和两行断行作为字面替换内容。 |
 | 上下有直线接缝，或轮廓带白边 | 指定利用原场景的天空、墙面或光线逐渐稀释背景网点，保留清晰且连贯的前景边缘。 |
 | 网点变成随机噪点，或印刷感覆盖了表情和细节 | 将圆形网点限定在照片和大字内部，分别指出疏点高光与密点暗部的位置，保留眼睛或物件边缘的细节。 |
+| 留白出现折痕、脏边或密集网点 | 让编辑只处理上方露出的纸面，保留字样、主体轮廓和接壤处的网点。 |

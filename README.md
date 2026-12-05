@@ -14,9 +14,37 @@
 
 这五张是作者提供的早期测试，保留了右上角的 `ORIGINAL` 小图。当前版直接交付独立海报，前后对比可以放在海报外展示。
 
-## 人物与物体实测
+## Pinterest 选图实测
 
-在 Pinterest 找到对应图像，再向原发布机构核实原片与授权。点击任一图片可查看大图。
+先在 Pinterest 挑选照片，核实公有领域授权后下载官方原片，再用本技能逐张编辑。点击原片和海报可查看大图。
+
+### 工位人像 · RELAY
+
+| 原片 | 生成海报 |
+| --- | --- |
+| [<img src="docs/images/pinterest-tests/portrait-original.jpg" width="320" alt="1941 年，电子技术员在工位上作业的彩色照片">](docs/images/pinterest-tests/portrait-original.jpg) | [<img src="docs/images/pinterest-tests/portrait-poster.jpg" width="320" alt="RELAY 复古彩印海报，技术员与大字叠印">](docs/images/pinterest-tests/portrait-poster.jpg) |
+
+[Pinterest 对应照片](https://i.pinimg.com/236x/ff/4a/17/ff4a176d6e379f2c0c0d10d7907813ee.jpg) · [美国国会图书馆原片](https://www.loc.gov/item/2017878368/)
+
+### 古典吉他 · TONE
+
+| 原片 | 生成海报 |
+| --- | --- |
+| [<img src="docs/images/pinterest-tests/object-original.jpg" width="320" alt="大都会艺术博物馆收藏的 Stauffer 吉他原片">](docs/images/pinterest-tests/object-original.jpg) | [<img src="docs/images/pinterest-tests/object-poster.jpg" width="320" alt="TONE 复古彩印海报，吉他琴颈越过木色衬线大字">](docs/images/pinterest-tests/object-poster.jpg) |
+
+[Pinterest 对应照片](https://i.pinimg.com/236x/8a/80/c8/8a80c8f745ca9c95421fa2132cd39a19.jpg) · [大都会艺术博物馆原片](https://www.metmuseum.org/art/collection/search/503928)
+
+### 约书亚树夜景 · VIGIL
+
+| 原片 | 生成海报 |
+| --- | --- |
+| [<img src="docs/images/pinterest-tests/tree-original.jpg" width="320" alt="约书亚树国家公园夜景原片，树边有一顶发光的帐篷">](docs/images/pinterest-tests/tree-original.jpg) | [<img src="docs/images/pinterest-tests/tree-poster.png" width="320" alt="VIGIL 复古彩印海报，约书亚树枝穿过深青色衬线大字">](docs/images/pinterest-tests/tree-poster.png) |
+
+[Pinterest 对应照片](https://i.pinimg.com/236x/a3/89/7e/a3897e2ad31afba20e3933edbfc058fe.jpg) · [美国国家公园管理局原片](https://npgallery.nps.gov/AssetDetail/a2a8fca1-f81e-4e60-80e1-ced3bb9afeaf)
+
+[选图入口、原片权利与生成记录](docs/photo-sources.md#pinterest-选图实测)
+
+## 此前的样片
 
 ### 月面人物 · DUST
 
