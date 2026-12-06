@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用 Codex 把照片做成 3:4 竖版海报。对照同一张《停靠》原片的复古印刷、第二世界拼贴和艺术明信片，在 GitHub 获取六爸照片海报 Skill。">
+  <meta name="author" content="六爸 Leo">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="六爸照片海报 · Liuba Photo Poster Skill">
+  <meta property="og:description" content="同一张《停靠》原片的三种做法。复古印刷、第二世界拼贴和艺术明信片。">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="canonical" href="https://leoliao19911017-stack.github.io/liuba-photo-poster-skill/">
+  <meta property="og:url" content="https://leoliao19911017-stack.github.io/liuba-photo-poster-skill/">
+  <meta property="og:image" content="https://leoliao19911017-stack.github.io/liuba-photo-poster-skill/images/halftone.webp">
+  <meta property="og:image:alt" content="六爸照片海报的复古印刷样例《停靠》">
+  <title>六爸照片海报 · Liuba Photo Poster Skill</title>
+  <link rel="icon" type="image/webp" href="images/liuba.webp">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body class="poster-page">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="poster-header gallery-wrap">
+    <a class="wordmark" href="./" aria-label="六爸照片海报首页">Leo.</a>
+    <nav class="poster-links" aria-label="页面导航">
+      <a class="poster-home" href="https://github.com/leoliao19911017-stack/liuba-photo-poster-skill#安装与使用">安装说明</a>
+      <a class="button primary poster-github" href="https://github.com/leoliao19911017-stack/liuba-photo-poster-skill">在 GitHub 获取 Skill</a>
+    </nav>
+  </header>
+
+  <main class="gallery-wrap" id="main">
+    <section aria-labelledby="poster-title">
+      <div class="poster-intro">
+        <div>
+          <h1 id="poster-title">六爸<span>照片</span>海报</h1>
+          <p class="poster-name" lang="en">Liuba Photo Poster Skill</p>
+        </div>
+        <p class="poster-purpose"><strong>用 Codex 把一张照片做成 3:4 竖版海报。</strong><br>从同一张《停靠》模拟原片开始。</p>
+      </div>
+
+      <div class="poster-grid" aria-label="一张照片的三种做法">
+        <figure class="poster-figure poster-source">
+          <a class="poster-preview" href="images/original.webp" aria-label="放大模拟原片">
+            <span class="preview-affordance" aria-hidden="true">＋</span>
+            <span class="poster-frame">
+              <img src="images/original.webp" width="900" height="1200" alt="《停靠》模拟原片，一辆深绿自行车靠在灰砖路旁的浅色墙下。">
+            </span>
+          </a>
+          <figcaption><h2>模拟原片</h2><p>《停靠》原始取景</p></figcaption>
+        </figure>
+        <figure class="poster-figure">
+          <a class="poster-preview" href="images/halftone.webp" aria-label="放大复古印刷海报">
+            <span class="preview-affordance" aria-hidden="true">＋</span>
+            <span class="poster-frame">
+              <img src="images/halftone.webp" width="900" height="1200" alt="暖米色的复古半色调海报，深绿车架遮住衬线标题《停靠》的部分笔画。" fetchpriority="high">
+            </span>
+          </a>
+          <figcaption><h2>复古印刷</h2><p>暖纸网点，车身压住标题。</p></figcaption>
+        </figure>
+        <figure class="poster-figure">
+          <a class="poster-preview" href="images/second-world.webp" aria-label="放大第二世界海报">
+            <span class="preview-affordance" aria-hidden="true">＋</span>
+            <span class="poster-frame">
+              <img src="images/second-world.webp" width="1200" height="1600" alt="第二世界拼贴。上半保留裁切后的自行车照片，下半的黑线小人沿弯曲的车架跨过纸缝。">
+            </span>
+          </a>
+          <figcaption><h2>第二世界</h2><p>车架变成跨过纸缝的小桥。</p></figcaption>
+        </figure>
+        <figure class="poster-figure">
+          <a class="poster-preview" href="images/postcard.webp" aria-label="放大艺术明信片">
+            <span class="preview-affordance" aria-hidden="true">＋</span>
+            <span class="poster-frame">
+              <img src="images/postcard.webp" width="1086" height="1448" alt="艺术明信片。完整自行车原片与纤维撕边下的小幅丝网印刷插画分置上下，邮戳跨过纸边。">
+            </span>
+          </a>
+          <figcaption><h2>艺术明信片</h2><p>手撕照片边，下方留一幅丝网印刷小画。</p></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="poster-dialog" id="poster-dialog" aria-labelledby="poster-dialog-title">
+    <div class="poster-dialog-top">
+      <h2 id="poster-dialog-title">作品预览</h2>
+      <button type="button" class="poster-close" aria-label="关闭预览" autofocus>×</button>
+    </div>
+    <img class="poster-dialog-image" alt="" width="900" height="1200">
+    <div class="poster-dialog-controls" aria-label="切换作品">
+      <button type="button" data-direction="-1">上一张</button>
+      <p aria-live="polite" class="poster-count"></p>
+      <button type="button" data-direction="1">下一张</button>
+    </div>
+  </dialog>
+</body>
+</html>
