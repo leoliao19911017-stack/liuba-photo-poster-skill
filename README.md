@@ -1,5 +1,10 @@
 # Liuba Photo Poster Skill
 
+## 海报风格
+
+- **复古印刷（默认）** · 米白纸、两行短诗、衬线大字和彩色半色调。上传照片后说「用 $liuba-photo-poster-skill 做一张复古印刷海报」。
+- **第二世界** · 上半保留等比裁切后的原片，下半把照片里的形状变成一个可见的动作。上传照片后说「用 $liuba-photo-poster-skill，风格选第二世界」。使用 ImageGen 创作纸面，合成需要 Python 3 和 FFmpeg（含 ffprobe）。[查看第二世界流程](references/second-world.md)
+
 [中文版海报](docs/gallery-zh.md)
 
 ## 风景
