@@ -4,7 +4,7 @@
 
 Liuba Photo Poster Skill turns a photo into a 3:4 portrait-format design in Codex. Choose a **Vintage Halftone Poster** with a serif title and two lines of poetry, a **Second World Photo Collage** that turns a detail from the photo into an action on paper, or an **Art Postcard** with a small screen-print illustration.
 
-由 [六爸 Leo](https://github.com/leoliao19911017-stack) 制作。
+由 [六爸 Leo](https://github.com/leoliao19911017-stack) 制作。 [在线查看三种海报示例](https://leoliao19911017-stack.github.io/liuba-photo-poster-skill/)
 
 ## 一张照片，三种风格
 
