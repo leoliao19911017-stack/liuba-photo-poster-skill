@@ -1,6 +1,6 @@
 ---
 name: liuba-photo-poster-skill
-description: 将用户提供的照片制作成 3:4 竖版海报或艺术明信片。默认使用巨幅衬线标题、两行短诗和彩色半色调网点的复古印刷风格。「第二世界」从原片里的一处形状生出纸面动作。「明信片」用细纤维撕边、象牙纸、小幅丝网印刷插画与圆邮戳组织原片。支持用户指定语言。
+description: 把参考照片做成 3:4 竖版海报或艺术明信片。默认使用复古半色调印刷，以衬线大字、两行短诗和彩色网点排版。「第二世界」照片拼贴把原片里的形状变成纸面动作。艺术明信片保留完整取景，再配丝网印刷小插画。支持指定文案语言。 Turn a photo into a vintage halftone poster, a Second World collage, or an art postcard.
 ---
 
 # Liuba Photo Poster Skill

@@ -1,10 +1,37 @@
-# Liuba Photo Poster Skill
+# 六爸照片海报 · Liuba Photo Poster Skill
 
-## 海报风格
+用 Codex 把一张照片做成 **3:4 竖版海报或艺术明信片**。可以做带衬线大字和短诗的复古半色调海报、从原片找出一个纸面动作的「第二世界」拼贴，也可以做保留完整取景的艺术明信片。
 
-- **复古印刷（默认）** · 米白纸、两行短诗、衬线大字和彩色半色调。上传照片后说「用 $liuba-photo-poster-skill 做一张复古印刷海报」。
-- **第二世界** · 上半保留等比裁切后的原片，下半把照片里的形状变成一个可见的动作。上传照片后说「用 $liuba-photo-poster-skill，风格选第二世界」。使用 ImageGen 创作纸面，合成需要 Python 3 和 FFmpeg（含 ffprobe）。[查看第二世界流程](references/second-world.md)
-- **艺术明信片** · 原片、细纤维撕边、丝网印刷小插画和一枚圆邮戳。上传照片后说「用 $liuba-photo-poster-skill，风格选明信片」。[查看艺术明信片流程](references/postcard.md)
+Liuba Photo Poster Skill turns a photo into a 3:4 portrait-format design in Codex. Choose a **Vintage Halftone Poster** with a serif title and two lines of poetry, a **Second World Photo Collage** that turns a detail from the photo into an action on paper, or an **Art Postcard** with a small screen-print illustration.
+
+由 [六爸 Leo](https://github.com/leoliao19911017-stack) 制作。
+
+## 一张照片，三种风格
+
+| 模拟原片 | 复古印刷 | 第二世界 | 艺术明信片 |
+| --- | --- | --- | --- |
+| [<img src="docs/images/second-world/bicycle-original.webp" width="175" alt="模拟原片：一辆深绿色自行车停在灰砖路边">](docs/images/second-world/bicycle-original.webp) | [<img src="docs/images/chinese/snapshots/03-parked-bike-poster.jpg" width="175" alt="复古半色调海报：自行车轮廓与衬线大字《停靠》重叠">](docs/images/chinese/snapshots/03-parked-bike-poster.jpg) | [<img src="docs/images/second-world/bicycle-second-world.png" width="175" alt="第二世界拼贴：纸面上的黑线小人扶着自行车车架搭成的桥跨过纸缝">](docs/images/second-world/bicycle-second-world.png) | [<img src="docs/images/postcard/bicycle-postcard.png" width="175" alt="艺术明信片：完整的自行车照片、圆邮戳和丝网印刷小插画">](docs/images/postcard/bicycle-postcard.png) |
+
+点图可看大图。原片是[《停靠》的模拟街景](docs/gallery-zh.md)。
+
+| 风格 | 照片怎样进入成品 | 制作参考 |
+| --- | --- | --- |
+| **复古印刷 · Vintage Halftone**（默认） | 保留主体与现场光线，用彩色网点、衬线大字和两行短诗重新排版。 | [复古印刷提示词](references/edit-prompt-zh.md) |
+| **第二世界 · Second World Photo Collage** | 上半保留等比裁切后的原片，下半把水纹、光线或轮廓变成纸面动作。 | [第二世界制作流程](references/second-world.md) |
+| **艺术明信片 · Art Postcard** | 上方等比排入完整取景，用细纤维撕边过渡到象牙纸。下方放丝网印刷小插画，右侧盖一枚圆邮戳。 | [艺术明信片制作流程](references/postcard.md) |
+
+## 安装与使用
+
+1. 将仓库完整克隆或解压到 `~/.agents/skills/liuba-photo-poster-skill`，确认这个目录下有 `SKILL.md`。也可以放进项目的 `.agents/skills/`。[Codex 技能安装文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+2. 在 Codex 上传一张照片，输入 `用 $liuba-photo-poster-skill 做一张复古印刷海报`。想试另外两种风格，把请求末尾改成 `做一张第二世界海报` 或 `做一张艺术明信片`。
+
+出图需要当前会话提供可编辑参考照片的图像工具。第二世界的合成脚本还需要 Python 3 和 FFmpeg（含 `ffprobe`）。
+
+## 常见问题
+
+**想保留原照片的完整取景，选哪一种？** 选艺术明信片。照片比例和版面不匹配时可以留纸边。第二世界会按上半区的比例裁切原片，并检查成品上半与用于合成的裁片逐像素一致。
+
+**可以指定中文文案吗？** 可以。可直接给出复古海报的标题和短诗、第二世界的旁白，或明信片的主体名称、地点和日期。未提供地点或日期时，明信片使用对应的「地点 · PLACE」「日期 · DATE」字段。
 
 ## 第二世界
 

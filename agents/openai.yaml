@@ -1,4 +1,4 @@
 interface:
-  display_name: "Liuba Photo Poster Skill"
+  display_name: "六爸照片海报 · Liuba Photo Poster Skill"
   short_description: "把照片做成三比四竖版海报，支持复古半色调、第二世界拼贴和艺术明信片"
   default_prompt: "用 $liuba-photo-poster-skill 把这张照片做成一张 3:4 竖版复古印刷海报。"
