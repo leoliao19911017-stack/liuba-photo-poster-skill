@@ -4,6 +4,7 @@
 
 - **复古印刷（默认）** · 米白纸、两行短诗、衬线大字和彩色半色调。上传照片后说「用 $liuba-photo-poster-skill 做一张复古印刷海报」。
 - **第二世界** · 上半保留等比裁切后的原片，下半把照片里的形状变成一个可见的动作。上传照片后说「用 $liuba-photo-poster-skill，风格选第二世界」。使用 ImageGen 创作纸面，合成需要 Python 3 和 FFmpeg（含 ffprobe）。[查看第二世界流程](references/second-world.md)
+- **艺术明信片** · 原片、细纤维撕边、丝网印刷小插画和一枚圆邮戳。上传照片后说「用 $liuba-photo-poster-skill，风格选明信片」。[查看艺术明信片流程](references/postcard.md)
 
 ## 第二世界
 
@@ -24,6 +25,16 @@
 | [<img src="docs/images/second-world/bicycle-original.webp" width="280" alt="模拟原片：灰砖路边停着一辆深绿色自行车">](docs/images/second-world/bicycle-original.webp) | [<img src="docs/images/second-world/bicycle-second-world.png" width="280" alt="成品：一名黑线小人扶着车架弯管，沿它搭成的桥跨过纸缝">](docs/images/second-world/bicycle-second-world.png) |
 
 自行车的两根车架管搭成一座小桥，一个人从上面跨过纸缝。[原片：《停靠》的模拟街景](docs/gallery-zh.md)
+
+## 艺术明信片
+
+原片保留完整取景。撕边以下用象牙纸、低饱和的丝网印刷小画和地点日期字段排版。
+
+| 原片 | 艺术明信片 |
+| --- | --- |
+| [<img src="docs/images/second-world/bicycle-original.webp" width="280" alt="模拟原片：灰砖路边停着一辆深绿色自行车">](docs/images/second-world/bicycle-original.webp) | [<img src="docs/images/postcard/bicycle-postcard.png" width="280" alt="明信片：保留自行车原片，撕边下方是一辆丝网印刷质感的小自行车">](docs/images/postcard/bicycle-postcard.png) |
+
+[原片：《停靠》的模拟街景](docs/gallery-zh.md)
 
 [中文版海报](docs/gallery-zh.md)
 
