@@ -5,6 +5,26 @@
 - **复古印刷（默认）** · 米白纸、两行短诗、衬线大字和彩色半色调。上传照片后说「用 $liuba-photo-poster-skill 做一张复古印刷海报」。
 - **第二世界** · 上半保留等比裁切后的原片，下半把照片里的形状变成一个可见的动作。上传照片后说「用 $liuba-photo-poster-skill，风格选第二世界」。使用 ImageGen 创作纸面，合成需要 Python 3 和 FFmpeg（含 ffprobe）。[查看第二世界流程](references/second-world.md)
 
+## 第二世界
+
+海报上半保留原片，下半把照片里的一处形状变成纸面上的动作。
+
+### 水纹 · 卷起一条弧线
+
+| 原片 | 第二世界海报 |
+| --- | --- |
+| [<img src="docs/images/second-world/water-ripples-original.jpg" width="280" alt="原片：水坑里两道深色水纹绕过浅色石子">](docs/images/second-world/water-ripples-original.jpg) | [<img src="docs/images/second-world/water-ripples-second-world.png" width="280" alt="成品：一名黑线小人把其中一道水纹卷成一卷">](docs/images/second-world/water-ripples-second-world.png) |
+
+两道水纹落到象牙纸上，其中一道被卷了起来。[原片：Unsinsis12，Wikimedia Commons，CC0](https://commons.wikimedia.org/wiki/File:Water_Rippling_In_Puddle.jpg)
+
+### 自行车 · 穿过车架的捷径
+
+| 原片 | 第二世界海报 |
+| --- | --- |
+| [<img src="docs/images/second-world/bicycle-original.webp" width="280" alt="模拟原片：灰砖路边停着一辆深绿色自行车">](docs/images/second-world/bicycle-original.webp) | [<img src="docs/images/second-world/bicycle-second-world.png" width="280" alt="成品：一名黑线小人扶着车架弯管，沿它搭成的桥跨过纸缝">](docs/images/second-world/bicycle-second-world.png) |
+
+自行车的两根车架管搭成一座小桥，一个人从上面跨过纸缝。[原片：《停靠》的模拟街景](docs/gallery-zh.md)
+
 [中文版海报](docs/gallery-zh.md)
 
 ## 风景
